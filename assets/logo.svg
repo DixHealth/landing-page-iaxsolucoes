@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision" viewBox="0 0 960 260" role="img" aria-label="NAVI by IAX">
+  <defs>
+    <linearGradient id="n-left-pillar" x1="0%" y1="100%" x2="80%" y2="0%">
+      <stop offset="0%" stop-color="#00E1FF"></stop>
+      <stop offset="28%" stop-color="#0088FF"></stop>
+      <stop offset="65%" stop-color="#002B80"></stop>
+      <stop offset="100%" stop-color="#020B26"></stop>
+    </linearGradient>
+    <linearGradient id="n-top-ribbon" x1="0%" y1="15%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#00EAFF"></stop>
+      <stop offset="25%" stop-color="#00A6FF"></stop>
+      <stop offset="65%" stop-color="#0044CC"></stop>
+      <stop offset="100%" stop-color="#021038"></stop>
+    </linearGradient>
+    <linearGradient id="n-right-pillar" x1="100%" y1="0%" x2="20%" y2="100%">
+      <stop offset="0%" stop-color="#00E1FF"></stop>
+      <stop offset="28%" stop-color="#0088FF"></stop>
+      <stop offset="65%" stop-color="#002B80"></stop>
+      <stop offset="100%" stop-color="#020B26"></stop>
+    </linearGradient>
+    <linearGradient id="n-bottom-ribbon" x1="0%" y1="15%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#021038"></stop>
+      <stop offset="35%" stop-color="#0044CC"></stop>
+      <stop offset="75%" stop-color="#00A6FF"></stop>
+      <stop offset="100%" stop-color="#00EAFF"></stop>
+    </linearGradient>
+    <linearGradient id="tri-grad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#00EAFF"></stop>
+      <stop offset="55%" stop-color="#0088FF"></stop>
+      <stop offset="100%" stop-color="#0040B8"></stop>
+    </linearGradient>
+  </defs>
+  <g id="icon-n">
+    <path d="M 22,95 C 22,68 48,68 72,84 L 72,178 L 22,211 Z" fill="url(#n-left-pillar)" stroke="url(#n-left-pillar)" stroke-width="2.4" stroke-linejoin="round"></path>
+    <path d="M 168,84 L 218,51 L 218,167 C 218,194 192,194 168,178 Z" fill="url(#n-right-pillar)" stroke="url(#n-right-pillar)" stroke-width="2.4" stroke-linejoin="round"></path>
+    <path d="M 22,95 L 22,48 C 22,16 50,12 75,29 L 146,76 C 155,82 161,92 161,104 L 161,142 L 72,84 C 48,68 22,68 22,95 Z" fill="url(#n-top-ribbon)" stroke="url(#n-top-ribbon)" stroke-width="2.4" stroke-linejoin="round"></path>
+    <path d="M 218,167 L 218,214 C 218,246 190,250 165,233 L 94,186 C 85,180 79,170 79,158 L 79,120 L 168,178 C 192,194 218,194 218,167 Z" fill="url(#n-bottom-ribbon)" stroke="url(#n-bottom-ribbon)" stroke-width="2.4" stroke-linejoin="round"></path>
+  </g>
+  <g id="text-navi" fill="#03102B" stroke="#03102B" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M 268,174 L 268,80 L 296,80 L 355,130 L 355,80 L 385,80 L 385,162 C 385,171 378,176 369,176 C 363,176 358,173 353,169 L 298,121 L 298,174 Z"></path>
+    <path d="M 382,174 L 429,92 C 435,82 443,78 453,78 C 463,78 471,82 477,92 L 524,174 L 491,174 L 453,108 L 415,174 Z"></path>
+    <path d="M 488,80 L 521,80 L 558,142 L 595,80 L 628,80 L 577,164 C 572,172 566,176 558,176 C 550,176 544,172 539,164 Z"></path>
+    <path d="M 633,80 L 664,80 L 664,174 L 633,174 Z"></path>
+  </g>
+  <polygon points="453,134 430,174 476,174" fill="url(#tri-grad)" stroke="url(#tri-grad)" stroke-width="1.6" stroke-linejoin="round"></polygon>
+  <g id="text-by-iax" fill="#0668E1" stroke="#0668E1" stroke-width="1.6" stroke-linejoin="round">
+    <path fill-rule="evenodd" d="M 702,126 L 712,126 L 712,143 C 715,139 719,137 724,137 C 734,137 741,145 741,156 C 741,167 734,175 724,175 C 719,175 715,173 712,169 L 712,174 L 702,174 Z M 721,145 C 715,145 712,150 712,156 C 712,162 715,167 721,167 C 727,167 731,162 731,156 C 731,150 727,145 721,145 Z"></path>
+    <path d="M 745,138 L 756,138 L 765,162 L 774,138 L 785,138 L 768,180 C 765,187 761,190 754,190 L 748,190 L 748,182 L 753,182 C 756,182 758,181 759,177 L 760,174 Z"></path>
+    <path d="M 799,116 L 812,116 L 812,174 L 799,174 Z"></path>
+    <path fill-rule="evenodd" d="M 845,116 L 859,116 L 883,174 L 869,174 L 864,161 L 840,161 L 835,174 L 821,174 Z M 852,130 L 844,151 L 860,151 Z"></path>
+    <path d="M 887,116 L 902,116 L 917,136 L 932,116 L 947,116 L 925,144 L 948,174 L 933,174 L 917,152 L 901,174 L 886,174 L 909,144 Z"></path>
+  </g>
+</svg>
